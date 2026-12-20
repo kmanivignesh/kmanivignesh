@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img alt="Open to work" src="https://img.shields.io/badge/OPEN%20TO%20WORK-2027%20Internships%20%26%20Full--time-00C4D9?style=for-the-badge&labelColor=0D1117"/>
   <img alt="Location" src="https://img.shields.io/badge/Bengaluru-India-FF2E97?style=for-the-badge&labelColor=0D1117"/>
 </p>
 
@@ -30,9 +29,8 @@ class ManiVignesh:
     education  = "B.Tech CSE (AI), Amrita Vishwa Vidyapeetham, Bengaluru (2023 - present)"
     focus      = ["Software Development", "Full-Stack", "Computer Vision", "NLP", "Big Data"]
     strength   = "Ownership: takes a project from concept to deployment"
-    practice   = "350 LeetCode problems, Data Structures & Algorithms"
+    practice   = "350+ LeetCode problems, Data Structures & Algorithms"
     leads      = "Teams, from planning to delivery"
-    looking_for = "2027 internships & full-time roles in Software Engineering / Applied AI"
 ```
 
 ---
