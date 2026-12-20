@@ -1,7 +1,7 @@
 # <h1 align="center">K. Mani Vignesh</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=22&duration=2500&pause=3000&color=2A7AEF&vCenter=true&width=800&lines=Software+Developer;Full-Stack+Developer;Applied+AI+%2F+ML+Engineer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=18&duration=2500&pause=4000&color=2A7AEF&vCenter=true&width=700&lines=Software+Developer;Full-Stack+Developer;Applied+AI+%2F+ML+Engineer" />
 </p>
 
 ---
