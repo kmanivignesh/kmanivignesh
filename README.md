@@ -14,15 +14,7 @@
 
 ---
 
-## At a glance
 
-| 🎓 CGPA | 🧩 LeetCode | 📄 Publications | 🛠️ Projects | 📦 Largest dataset |
-|:--:|:--:|:--:|:--:|:--:|
-| **8.87 / 10** | **350** problems | **2** (IEEE · Springer) | **8+** shipped | **466K+** records |
-
----
-
-## About me
 
 ```python
 class ManiVignesh:
